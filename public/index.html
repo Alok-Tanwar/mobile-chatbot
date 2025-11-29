@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Shopping Chat Agent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>📱 Mobile Shopping Assistant</h1>
+            <p>Ask me about mobile phones in India!</p>
+            <div class="header-buttons">
+                <button id="historyBtn" class="history-btn" onclick="viewHistory()">📜 History</button>
+                <button id="clearBtn" class="clear-btn">Clear Chat</button>
+            </div>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <div class="message-content">
+                    <p>👋 Hello! I'm your mobile shopping assistant. I can help you:</p>
+                    <ul>
+                        <li>Find phones based on your budget and needs</li>
+                        <li>Compare different phone models</li>
+                        <li>Explain technical features</li>
+                        <li>Get current market prices</li>
+                    </ul>
+                    <p>Try asking: "Best camera phone under ₹30k" or "Compare Pixel 8a vs OnePlus 12R"</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="chat-input-container">
+            <div class="input-wrapper">
+                <textarea 
+                    id="userInput" 
+                    placeholder="Ask about mobile phones..." 
+                    rows="1"
+                    maxlength="1000"
+                ></textarea>
+                <button id="sendBtn" class="send-btn">
+                    <span>Send</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+            <div class="char-counter">
+                <span id="charCount">0</span> / 1000
+            </div>
+        </div>
+        
+        <div class="loading-indicator" id="loadingIndicator">
+            <div class="typing-indicator">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <p>Searching for the best phones...</p>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
